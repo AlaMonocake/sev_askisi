@@ -24,9 +24,9 @@ const username:string= "UwU";
         <Messages content={messages}/>
       </div>
 
-      <div>
+      <div className="bg-slate-800 pl-5">
         <InputField value={input} onChange={(e) => setInput(e.target.value)}/>
-      <button  className="rounded-xl bg-red-800 p-2" onClick={handleSend}>Send</button>
+      <button  className="rounded-xl bg-red-800 p-2 text-white" onClick={handleSend}>Send</button>
     </div>
     </>
   )

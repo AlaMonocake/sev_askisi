@@ -7,7 +7,7 @@ const InputField = ({ value, onChange }: InputFieldProps) => {
 
     return (
         <>
-            <input className="bg-slate-400 h-8"
+            <input className="bg-slate-400 h-8 rounded-md"
             type="text"
             placeholder="Enter your message."
             autoFocus={true}

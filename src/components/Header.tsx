@@ -1,5 +1,5 @@
 import ico from "/src/assets/ico.png";
-import avi from "/src/assets/avatar.png";
+import avi from "/src/assets/mypfp.jpg";
 
 type HeaderProps = {
     username: string;
@@ -14,7 +14,7 @@ const Header = ({username}:HeaderProps ): React.JSX.Element => {
             type="text"
             placeholder=" Search anything"/>
             <div className="flex">
-                <img alt="Your profile picture" src={avi} height="30px"></img>
+                <img alt="Your profile picture" src={avi} height="30px" width="35px"></img>
                 <p className="ml-2">{username}</p>
             </div>
 
